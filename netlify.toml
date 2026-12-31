@@ -1,0 +1,7 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+# Static, single-file site: there is no framework and nothing to install.
+# The build only copies the page to index.html so that it is served at "/".
+[build]
+  command = "mkdir -p dist && cp 'NamMove — Book Seats & Cargo Across Namibia.html' dist/index.html"
+  publish = "dist"
